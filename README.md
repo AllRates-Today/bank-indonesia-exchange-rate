@@ -363,3 +363,5 @@ getRate('USD', 'IDR', { apiKey: 'art_live_...' }).then((pair) => console.log(pai
 ## 📜 License
 
 MIT
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
